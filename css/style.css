@@ -1,0 +1,35 @@
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #2A7B9B;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(128, 199, 87, 1) 45%, rgba(237, 221, 83, 1) 64%);
+}
+button{
+    padding: 12px 24px;
+    border: none;
+    border-radius: 50px; 
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.timerStart{
+    background-color: chartreuse;
+}
+.timerpause{
+    background-color:crimson;
+}
+.timerreset{
+    background-color: bisque;
+}
+.timerPar{
+    text-align: center;
+    font-size: 70px;
+    color: white;
+}
