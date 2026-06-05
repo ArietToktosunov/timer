@@ -10,7 +10,7 @@ startBtn.addEventListener('click', () =>{
     RunTimer = setInterval(() =>{
         ++countSS
         timerPar.innerText = (Math.floor(countSS/3600)<10 ? '0' + Math.floor(countSS/3600) : Math.floor(countSS/3600)) +':'+ (Math.floor((countSS/60))%60<10 ? '0' + Math.floor((countSS/60))%60 : Math.floor((countSS/60))%60) +':'+ (countSS%60 < 10 ? '0' + countSS % 60 : countSS % 60) 
-    },1000)
+    },1)
 })  
 pauseBtn.addEventListener('click', () =>{
     clearInterval(RunTimer)
